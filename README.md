@@ -8,6 +8,16 @@ The NCBI SRA Toolkit retrieves Sequence Read Archive runs and converts them to F
 
 **[Installation](#installation) · [Quick Start](#quick-start) · [Usage](#usage) · [Inputs and Outputs](#inputs-and-outputs) · [Technical Details](#technical-details) · [Citation](#license-and-citation)**
 
+## What's Included
+
+NCBI SRA Toolkit 3.4.1 defaults to `fasterq-dump`. Name the program before an accession.
+
+- `prefetch` downloads runs. Discovery and inspection tools include `sra-search`, `sra-info` and `sra-stat`.
+- `fastq-dump` and `sam-dump` export reads and alignments. `fasterq-dump` can require substantial scratch space.
+- `vdb-config`, `vdb-validate` and `vdb-dump` handle configuration, validation and inspection.
+
+Remote access requires a network connection, and protected runs need your own credentials. This image omits `fastq-load` and `kar`.
+
 ## Installation
 
 New to TAFFISH? [Install TAFFISH](https://github.com/taffish/taffish-docs/blob/main/en/quick-start.en.md#install-taffish) and prepare a supported container backend first.
